@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Catherine Munyao | Remote Ops & Logistics VA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ------------------------------------------------------------------
+           CREATIVE & INTERACTIVE COLOR PALETTE – fresh but professional
+           Primary: deep teal -> #0f4c5c (trust + energy)
+           Secondary: warm coral -> #f49b7b (friendly accent)
+           Accent: soft gold -> #e9b35f (approachable)
+           Background: warm off-white -> #fef9f2 (easy on eyes)
+           Cards: soft white with subtle gradient
+        ------------------------------------------------------------------ */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        
+        :root { 
+            --primary: #0f4c5c;        /* deep teal – confident */
+            --primary-light: #1d6b7c;   /* lighter teal for hover */
+            --secondary: #f49b7b;       /* warm coral – inviting */
+            --accent: #e9b35f;           /* soft gold – interactive */
+            --soft-bg: #fff7ed;          /* warm off-white (like latte) */
+            --card-bg: #ffffff;
+            --text-dark: #1e2f3a;
+            --text-soft: #3a4f5e;
+            --border-light: #e4d5c5;     /* warm beige border */
+            --gradient-soft: linear-gradient(145deg, #fff3e6, #ffeede);
+            
+            /* responsive spacing & typography */
+            --space-unit: clamp(0.5rem, 2vw, 1.2rem);
+            --font-h1: clamp(2.2rem, 8vw, 4.2rem);
+            --font-h2: clamp(1.8rem, 6vw, 2.8rem);
+            --font-h3: clamp(1.3rem, 4vw, 1.8rem);
+            --font-body: clamp(0.95rem, 3vw, 1.2rem);
+            --font-small: clamp(0.8rem, 2.5vw, 0.95rem);
+        }
+        
+        body { 
+            background-color: var(--soft-bg);
+            color: var(--text-dark); 
+            line-height: 1.5; 
+            font-weight: 400;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        
+        /* flexible container */
+        .container { 
+            width: 100%;
+            max-width: 1400px; 
+            margin: 0 auto; 
+            padding: 0 max(16px, 4vw); 
+        }
+        
+        /* ---------- HEADER (fresh & interactive) ---------- */
+        header { 
+            background-color: #ffffff;
+            box-shadow: 0 4px 20px rgba(239, 150, 84, 0.08);
+            padding: 0.8rem 0;
+            position: fixed; 
+            width: 100%; 
+            top: 0; 
+            z-index: 100; 
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        nav { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            width: 100%;
+        }
+        
+        .logo { 
+            font-size: clamp(1.2rem, 5vw, 1.8rem); 
+            font-weight: 600; 
+            color: var(--primary);
+            letter-spacing: -0.3px;
+            text-decoration: none;
+            white-space: nowrap;
+            background: var(--gradient-soft);
+            padding: 0.3rem 1rem 0.3rem 1.2rem;
+            border-radius: 40px;
+            border: 1px solid var(--secondary);
+            transition: 0.2s;
+        }
+        .logo:hover {
+            background: var(--secondary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        .nav-links { 
+            display: flex; 
+            gap: clamp(1rem, 3vw, 2.5rem); 
+            align-items: center; 
+        }
+        
+        .nav-links a { 
+            color: var(--text-soft); 
+            text-decoration: none; 
+            font-weight: 500; 
+            font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+            transition: 0.2s;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 4px;
+        }
+        
+        .nav-links a:hover { 
+            color: var(--primary); 
+            border-bottom-color: var(--accent);
+            transform: translateY(-1px);
+        }
+        
+        .mobile-menu-btn { 
+            display: none; 
+            font-size: clamp(1.8rem, 6vw, 2.2rem); 
+            color: var(--primary); 
+            cursor: pointer; 
+        }
+        
+        /* ---------- HERO (fresh gradient) ---------- */
+        .hero { 
+            padding: clamp(100px, 20vh, 180px) 0 clamp(50px, 8vh, 80px); 
+            background: linear-gradient(135deg, #fffaf2 0%, #ffeede 100%);
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .hero-content { 
+            max-width: min(1100px, 95%); 
+            margin: 0 auto; 
+            text-align: center; 
+        }
+        
+        .hero-name {
+            font-size: var(--font-h1);
+            font-weight: 600;
+            background: linear-gradient(135deg, var(--primary) 30%, var(--secondary) 80%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.3rem;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+        
+        .hero-title {
+            font-size: clamp(1.2rem, 4vw, 2rem);
+            font-weight: 400;
+            color: var(--primary-light);
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero-tagline {
+            font-size: var(--font-body);
+            color: var(--text-soft);
+            max-width: min(900px, 95%);
+            margin: 0 auto 2rem;
+            font-weight: 350;
+            line-height: 1.6;
+        }
+        
+        .remote-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.6rem 2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: var(--font-small);
+            margin-bottom: 1.5rem;
+            border: 2px solid var(--accent);
+            box-shadow: 0 4px 8px rgba(239, 150, 84, 0.2);
+        }
+        .remote-badge i { color: var(--accent); }
+        
+        /* ---------- BUTTONS (playful) ---------- */
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: white;
+            border: 2px solid var(--primary);
+            border-radius: 60px;
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+            margin: 0.4rem;
+            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+            box-shadow: 0 4px 0 rgba(15, 76, 92, 0.1);
+        }
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+            border-color: var(--secondary);
+            box-shadow: 0 4px 0 #c47a5b;
+        }
+        .btn-primary:hover { 
+            background: #e68462; 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 #c47a5b;
+        }
+        .btn-outline:hover { 
+            background: var(--accent); 
+            color: white;
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        
+        /* ---------- SECTIONS (alternating warm tones) ---------- */
+        section { 
+            padding: clamp(3rem, 10vh, 6rem) 0; 
+            background-color: white; 
+            width: 100%;
+        }
+        section:nth-child(even) { 
+            background: var(--gradient-soft); 
+        }
+        
+        .section-title {
+            font-size: var(--font-h2);
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            text-align: center;
+            letter-spacing: -0.02em;
+            position: relative;
+        }
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 120px;
+            height: 4px;
+            background: var(--accent);
+            margin: 0.8rem auto 0;
+            border-radius: 4px;
+        }
+        
+        .section-sub {
+            text-align: center;
+            color: var(--text-soft);
+            max-width: min(800px, 90%);
+            margin: 0 auto 2.5rem;
+            font-size: var(--font-body);
+        }
+        
+        /* ---------- WHY CHOOSE US (6 key reasons) ---------- */
+        .why-choose-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+            gap: clamp(1.2rem, 3vw, 2rem);
+            margin: 2rem 0;
+        }
+        .choose-card {
+            background: white;
+            padding: 2rem 1.5rem;
+            border-radius: 32px;
+            border: 2px solid var(--border-light);
+            transition: 0.25s;
+            box-shadow: 0 6px 0 #e4d5c5;
+            position: relative;
+            top: 0;
+        }
+        .choose-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-8px);
+            box-shadow: 0 14px 0 var(--secondary);
+            background: #fffcf8;
+        }
+        .choose-icon {
+            font-size: 2.2rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        .choose-card h3 {
+            font-size: var(--font-h3);
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+        .choose-card p {
+            color: var(--text-soft);
+            line-height: 1.6;
+            font-size: var(--font-body);
+        }
+        
+        /* ---------- REVIEW SECTION (client feedback) ---------- */
+        .review-section {
+            background: white;
+            border-radius: 48px;
+            padding: 3rem 2rem;
+            margin-top: 3rem;
+            border: 3px solid var(--accent);
+            box-shadow: 0 12px 0 var(--primary);
+        }
+        .review-form {
+            max-width: 600px;
+            margin: 2rem auto 0;
+        }
+        .review-form input, .review-form select, .review-form textarea {
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1.2rem;
+            border: 2px solid var(--border-light);
+            border-radius: 30px;
+            font-size: 1rem;
+            background: white;
+        }
+        .review-form textarea {
+            border-radius: 25px;
+            resize: vertical;
+        }
+        .review-form button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.2s;
+            border: 2px solid var(--accent);
+            width: 100%;
+        }
+        .review-form button:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 #c47a5b;
+        }
+        .rating-stars {
+            display: flex;
+            gap: 0.5rem;
+            justify-content: center;
+            margin: 1rem 0;
+            font-size: 2rem;
+            color: var(--accent);
+            cursor: pointer;
+        }
+        .rating-stars i:hover {
+            transform: scale(1.2);
+            color: var(--secondary);
+        }
+        
+        /* ---------- REST OF STYLES (unchanged from previous) ---------- */
+        .why-grid, .services-grid, .work-grid {
+            display: grid;
+            gap: clamp(1.2rem, 3vw, 2rem);
+            margin-top: 1.5rem;
+            width: 100%;
+        }
+        .why-grid { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+        .services-grid { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+        .work-grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+        
+        .why-card, .service-card, .work-card {
+            background: white;
+            padding: clamp(1.5rem, 4vw, 2.5rem) clamp(1.2rem, 3vw, 2rem);
+            border-radius: 32px;
+            border: 2px solid var(--border-light);
+            transition: 0.25s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            height: 100%;
+            box-shadow: 0 6px 0 #e4d5c5;
+            position: relative;
+            top: 0;
+        }
+        .why-card:hover, .service-card:hover, .work-card:hover { 
+            border-color: var(--accent); 
+            transform: translateY(-8px);
+            box-shadow: 0 14px 0 var(--secondary);
+            background: #fffcf8;
+        }
+        
+        .service-icon {
+            font-size: clamp(2rem, 6vw, 2.8rem);
+            color: var(--secondary);
+            margin-bottom: 1.2rem;
+            transition: 0.2s;
+        }
+        .service-card:hover .service-icon {
+            color: var(--accent);
+            transform: scale(1.1);
+        }
+        
+        .why-card h3, .service-card h3 {
+            font-size: var(--font-h3);
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .why-card p, .service-card p, .work-desc {
+            color: var(--text-soft);
+            line-height: 1.6;
+            font-size: var(--font-body);
+        }
+        .service-highlight {
+            font-size: var(--font-small);
+            color: var(--primary-light);
+            border-top: 2px dashed var(--accent);
+            padding-top: 1rem;
+            margin-top: 0.8rem;
+        }
+        .service-highlight i { color: var(--secondary); margin-right: 6px; }
+        
+        .work-sub {
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: var(--font-small);
+        }
+        .work-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+        .work-tag {
+            background: var(--soft-bg);
+            color: var(--primary);
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-size: var(--font-small);
+            font-weight: 500;
+            border: 1px solid var(--accent);
+        }
+        .work-tag:hover {
+            background: var(--accent);
+            color: white;
+        }
+        
+        /* Tools grid */
+        .tools-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: clamp(1rem, 3vw, 2rem);
+            margin: 2rem 0;
+        }
+        .tool-item {
+            font-size: var(--font-body);
+            font-weight: 500;
+            color: var(--text-soft);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+            text-decoration: none;
+            transition: 0.2s;
+            background: white;
+            padding: 1rem 1.5rem;
+            border-radius: 60px;
+            border: 2px solid var(--border-light);
+            box-shadow: 0 4px 0 #e4d5c5;
+            cursor: pointer;
+            min-width: 100px;
+        }
+        .tool-item i { 
+            font-size: clamp(1.8rem, 5vw, 2.5rem); 
+            color: var(--secondary); 
+            transition: 0.2s;
+        }
+        .tool-item:hover { 
+            transform: translateY(-6px);
+            border-color: var(--secondary);
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 10px 0 var(--secondary);
+        }
+        .tool-item:hover i { color: var(--accent); }
+        
+        /* Tool description panel - UNIFIED for all tools */
+        .tool-description-panel {
+            display: none;
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 900px;
+            border: 3px solid var(--accent);
+            box-shadow: 0 15px 0 var(--primary);
+            position: relative;
+            animation: slideUp 0.3s;
+        }
+        .tool-description-panel.active {
+            display: block;
+        }
+        .tool-description-panel h3 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .tool-description-panel h3 i {
+            color: var(--secondary);
+            font-size: 2.2rem;
+        }
+        .tool-description-panel ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.2rem;
+        }
+        .tool-description-panel li {
+            background: var(--soft-bg);
+            padding: 1.2rem;
+            border-radius: 24px;
+            border-left: 4px solid var(--secondary);
+            font-size: 1rem;
+            color: var(--text-dark);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+        .tool-description-panel li strong {
+            color: var(--primary);
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .close-tool-panel {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .close-tool-panel:hover {
+            background: var(--primary);
+        }
+        
+        /* Education cards - clickable */
+        .edu-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: clamp(1rem, 3vw, 2rem);
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        .edu-card {
+            background: white;
+            padding: 1.2rem 2.5rem;
+            border-radius: 60px;
+            border: 2px solid var(--border-light);
+            text-align: center;
+            min-width: 200px;
+            transition: 0.2s;
+            box-shadow: 0 6px 0 #e4d5c5;
+            cursor: pointer;
+        }
+        .edu-card:hover { 
+            border-color: var(--accent); 
+            transform: scale(1.02) translateY(-4px);
+            background: var(--secondary);
+            color: white;
+            box-shadow: 0 10px 0 var(--primary);
+        }
+        .edu-card:hover h5, .edu-card:hover p { color: white; }
+        .edu-card h5 { font-size: 1.2rem; color: var(--primary); margin-bottom: 0.2rem; font-weight: 600; }
+        .edu-card p { color: var(--text-soft); font-size: 0.95rem; }
+        
+        /* Skills panel (hidden until click) */
+        .skills-panel {
+            display: none;
+            background: white;
+            border-radius: 40px;
+            padding: 2.5rem;
+            margin: 2rem auto;
+            max-width: 900px;
+            border: 3px solid var(--accent);
+            box-shadow: 0 15px 0 var(--primary);
+            position: relative;
+            animation: slideUp 0.3s;
+        }
+        .skills-panel.active { display: block; }
+        .skills-panel h3 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .skills-panel h3 i { color: var(--secondary); font-size: 2.2rem; }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.2rem;
+        }
+        .skill-item {
+            background: var(--soft-bg);
+            padding: 1.2rem;
+            border-radius: 24px;
+            border-left: 4px solid var(--secondary);
+            font-size: 1rem;
+            color: var(--text-dark);
+        }
+        .skill-item strong {
+            color: var(--primary);
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .close-skills-panel {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        .close-skills-panel:hover { background: var(--primary); }
+        
+        /* Contact */
+        .contact-block {
+            text-align: center;
+            max-width: min(800px, 95%);
+            margin: 0 auto;
+            background: white;
+            padding: clamp(2rem, 6vw, 4rem);
+            border-radius: 80px 80px 40px 40px;
+            border: 3px solid var(--accent);
+            box-shadow: 0 12px 0 var(--primary);
+        }
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            padding: 0.7rem 1.8rem;
+            border-radius: 60px;
+            border: 2px solid var(--secondary);
+            background: white;
+            transition: 0.2s;
+            font-size: var(--font-small);
+            box-shadow: 0 4px 0 #c47a5b;
+        }
+        .contact-item i { font-size: 1.4rem; color: var(--primary); }
+        .contact-item:hover { 
+            border-color: var(--accent); 
+            background: var(--primary);
+            color: white;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 0 var(--secondary);
+        }
+        .contact-item:hover i { color: var(--accent); }
+        
+        .schedule-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0 1.5rem;
+        }
+        .location {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            font-size: var(--font-small);
+            font-weight: 500;
+        }
+        
+        /* Footer */
+        footer { 
+            background: var(--primary); 
+            padding: 3rem 0 2rem; 
+            border-top: 4px solid var(--accent);
+            text-align: center;
+            color: white;
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-links a {
+            color: #f0e2d0;
+            text-decoration: none;
+            font-size: var(--font-small);
+            font-weight: 500;
+        }
+        .footer-links a:hover { color: var(--accent); }
+        footer p { color: #f0e2d0; }
+        
+        /* AI Assistant (unchanged) */
+        .ai-assistant {
+            position: fixed;
+            bottom: clamp(15px, 4vw, 25px);
+            right: clamp(15px, 4vw, 25px);
+            z-index: 9999;
+        }
+        .ai-avatar {
+            position: relative;
+            width: clamp(55px, 12vw, 70px);
+            height: clamp(55px, 12vw, 70px);
+            background: linear-gradient(135deg, var(--secondary), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 10px 0 #b36b4f, 0 8px 25px rgba(15,76,92,0.4);
+            animation: float 3s infinite;
+            border: 3px solid white;
+        }
+        .avatar-pulse {
+            position: absolute; width: 100%; height: 100%; border-radius: 50%;
+            background: var(--accent); opacity: 0.4; animation: pulse 2s infinite;
+        }
+        .avatar-image {
+            position: relative; width: clamp(40px, 9vw, 52px); height: clamp(40px, 9vw, 52px);
+            background: white; border-radius: 50%; display: flex; align-items: center;
+            justify-content: center; font-size: clamp(1.5rem, 5vw, 2rem); color: var(--primary);
+            z-index: 2;
+        }
+        .avatar-status {
+            position: absolute; bottom: -2px; right: -2px; background: var(--primary);
+            padding: 0.2rem 0.8rem; border-radius: 30px; font-size: 0.65rem;
+            font-weight: 600; border: 2px solid var(--accent); color: white;
+            white-space: nowrap;
+        }
+        .ai-window {
+            position: absolute; bottom: calc(100% + 20px); right: 0;
+            width: min(420px, calc(100vw - 40px));
+            height: min(600px, calc(85vh - 40px));
+            background: white; border-radius: 40px; box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+            overflow: hidden; display: none; flex-direction: column;
+            border: 3px solid var(--accent);
+        }
+        .ai-window.active { display: flex; animation: slideIn 0.3s; }
+        .ai-header {
+            background: var(--primary); color: white; padding: 15px 20px;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 3px solid var(--secondary);
+        }
+        .header-left { display: flex; align-items: center; gap: 15px; }
+        .header-avatar {
+            width: 45px; height: 45px; background: var(--accent); border-radius: 20px;
+            display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
+        }
+        .header-info h3 { font-size: 1.1rem; font-weight: 600; }
+        .verified-badge { color: var(--accent); }
+        .header-actions { display: flex; gap: 8px; }
+        .header-btn {
+            background: rgba(255,255,255,0.2); border: none; color: white;
+            width: 30px; height: 30px; border-radius: 10px; cursor: pointer;
+        }
+        .welcome-banner {
+            background: linear-gradient(135deg, var(--soft-bg), #ffeede);
+            padding: 15px; border-bottom: 2px solid var(--secondary);
+        }
+        .ai-chat {
+            flex: 1; overflow-y: auto; padding: 20px; background: #fefcf9;
+            display: flex; flex-direction: column; gap: 15px;
+        }
+        .message-row { display: flex; gap: 12px; }
+        .bot-avatar { background: var(--accent); }
+        .user-row .message-content {
+            background: var(--primary); color: white; padding: 12px 18px;
+            border-radius: 25px 25px 5px 25px;
+        }
+        .bot-content {
+            background: white; padding: 15px; border-radius: 25px 25px 25px 5px;
+            border: 2px solid var(--border-light);
+        }
+        .action-grid {
+            display: grid; grid-template-columns: repeat(2,1fr); gap: 10px; margin: 10px 0;
+        }
+        .action-chip {
+            background: var(--soft-bg); border: 2px solid var(--border-light);
+            border-radius: 40px; padding: 12px 5px; text-align: center;
+            font-size: 0.85rem; font-weight: 600; color: var(--primary);
+            cursor: pointer; transition: 0.2s;
+        }
+        .action-chip:hover { background: var(--secondary); color: white; border-color: var(--secondary); }
+        .ai-input {
+            padding: 15px; background: white; border-top: 3px solid var(--secondary);
+        }
+        .input-wrapper {
+            display: flex; align-items: center; background: var(--soft-bg);
+            border-radius: 60px; padding: 5px; border: 2px solid var(--border-light);
+        }
+        .input-wrapper input { flex: 1; padding: 12px; border: none; background: transparent; }
+        .send-btn { background: var(--secondary); color: white; }
+        .attach-btn { background: white; color: var(--primary); }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn { display: block; }
+            .nav-links { 
+                display: none; 
+                flex-direction: column; 
+                position: absolute; 
+                top: 70px; 
+                left: 0; 
+                right: 0; 
+                background: white; 
+                padding: 2rem; 
+                box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+                border-bottom: 3px solid var(--secondary);
+                gap: 1.2rem;
+            }
+            .nav-links.active { display: flex; }
+        }
+        
+        @keyframes float { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-8px);} }
+        @keyframes pulse { 0%{transform:scale(1);opacity:0.4;} 100%{transform:scale(1.5);opacity:0;} }
+        @keyframes slideIn { from{transform:translateY(20px);opacity:0;} to{transform:translateY(0);opacity:1;} }
+        @keyframes slideUp { from{transform:translateY(20px);opacity:0;} to{transform:translateY(0);opacity:1;} }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">CATHERINE MUNYAO</a>
+                <div class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" onclick="closeMenu()">Home</a>
+                    <a href="#about" onclick="closeMenu()">About</a>
+                    <a href="#services" onclick="closeMenu()">Services</a>
+                    <a href="#work" onclick="closeMenu()">Work samples</a>
+                    <a href="#why-choose" onclick="closeMenu()">Why Choose Us</a>
+                    <a href="#education" onclick="closeMenu()">Education</a>
+                    <a href="#contact" onclick="closeMenu()">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <a href="#contact" class="remote-badge"><i class="fas fa-globe"></i> Available for remote work worldwide</a>
+            <h1 class="hero-name">Catherine Munyao</h1>
+            <div class="hero-title">Remote Operations & Logistics Virtual Assistant</div>
+            <div class="hero-tagline">
+                I don't just manage tasks — I manage your operational continuity. 
+                I help busy founders streamline supply chains, automate workflows, and reduce costs — entirely remotely.
+            </div>
+            <div class="schedule-row">
+                <!-- Google Calendar booking link with pre-filled organizer email -->
+                <a href="https://calendar.google.com/calendar/u/0/r/eventedit?text=Strategy+Session+with+Catherine+Munyao&details=Discuss+your+operational+needs&add=mbithemunyao%40gmail.com" target="_blank" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Schedule call</a>
+                <a href="https://wa.me/254715317864?text=Hi%20Catherine%2C%20I'm%20interested" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp me</a>
+                <a href="javascript:void(0)" onclick="openAIAssistant()" class="btn btn-outline"><i class="fas fa-robot"></i> AI Assistant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="hero-tagline" style="max-width: 800px; margin-bottom: 50px;">
+                I'm the operations partner who doesn't just handle tasks — I manage your most valuable asset: Time. 
+                With 9+ years in logistics, procurement, and data systems, I help executives break free from operational details.
+            </div>
+            <div class="why-grid">
+                <div class="why-card"><h3>Proactive Foresight</h3><p>I anticipate bottlenecks before they happen — customs, supplier risks, inventory gaps. I offer solutions, not just reports.</p></div>
+                <div class="why-card"><h3>Confidential & Discreet</h3><p>I operate with utmost professionalism, safeguarding sensitive data as a trusted extension of your team.</p></div>
+                <div class="why-card"><h3>Technology-Driven</h3><p>I integrate cloud tools (ERP, SharePoint, Power BI) to create frictionless operations.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US - 6 KEY REASONS -->
+    <section id="why-choose" style="background: var(--gradient-soft);">
+        <div class="container">
+            <h2 class="section-title">Why Clients Choose Me</h2>
+            <p class="section-sub">Six compelling reasons to partner with me for your remote operations</p>
+            <div class="why-choose-grid">
+                <div class="choose-card"><div class="choose-icon"><i class="fas fa-clock"></i></div><h3>24/7 Operational Coverage</h3><p>I work across time zones, ensuring your business never sleeps — urgent shipments, vendor queries, and compliance issues handled anytime.</p></div>
+                <div class="choose-card"><div class="choose-icon"><i class="fas fa-chart-line"></i></div><h3>Data-Driven Decisions</h3><p>I build real-time dashboards (Power BI, SharePoint) so you see KPIs instantly — no more waiting for end-of-month reports.</p></div>
+                <div class="choose-card"><div class="choose-icon"><i class="fas fa-shield-alt"></i></div><h3>100% Compliance Guarantee</h3><p>From E‑citizen payments to customs declarations, I ensure every document meets regulatory standards — zero penalties to date.</p></div>
+                <div class="choose-card"><div class="choose-icon"><i class="fas fa-dollar-sign"></i></div><h3>Cost-Saving Automation</h3><p>I slash manual work by 80% using Zapier, Excel macros, and cloud tools — saving you thousands in operational costs.</p></div>
+                <div class="choose-card"><div class="choose-icon"><i class="fas fa-phone-alt"></i></div><h3>Dedicated Support</h3><p>You get a dedicated ops partner, not a ticket system. Direct WhatsApp/email access with response under 2 hours.</p></div>
+                <div class="choose-card"><div class="choose-icon"><i class="fas fa-globe"></i></div><h3>Global Experience</h3><p>I've handled logistics across Africa, Europe, and Asia — familiar with international trade regulations, freight forwarders, and ports.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <p class="section-sub">Completely virtual support — I work from anywhere to keep your operations running smoothly.</p>
+            <div class="services-grid">
+                <a href="#contact" class="service-card"><div class="service-icon"><i class="fas fa-ship"></i></div><h3>Remote Logistics</h3><p>Airfreight tracking, export docs, customs compliance — all via cloud tools.</p><div class="service-highlight"><i class="fas fa-check-circle"></i> 95% reduction in flight offloads</div></a>
+                <a href="#contact" class="service-card"><div class="service-icon"><i class="fas fa-clipboard-list"></i></div><h3>Virtual Procurement</h3><p>Vendor vetting, PO management, ERP updates — organized and cost-effective.</p><div class="service-highlight"><i class="fas fa-check-circle"></i> 90% error reduction</div></a>
+                <a href="#contact" class="service-card"><div class="service-icon"><i class="fas fa-chart-bar"></i></div><h3>Data & Dashboards</h3><p>Remote KPIs, SharePoint dashboards, sales forecasting — data into decisions.</p><div class="service-highlight"><i class="fas fa-check-circle"></i> Real-time shipping dashboard</div></a>
+                <a href="#contact" class="service-card"><div class="service-icon"><i class="fas fa-truck"></i></div><h3>Fleet & Inventory</h3><p>Digital checklists, vehicle tracking, inventory sheets — all in the cloud.</p><div class="service-highlight"><i class="fas fa-check-circle"></i> 6+ vehicles tracked daily</div></a>
+                <a href="#contact" class="service-card"><div class="service-icon"><i class="fas fa-file-invoice"></i></div><h3>Export Compliance</h3><p>E‑citizen processing, declarations, compliance checks — remote paperwork.</p><div class="service-highlight"><i class="fas fa-check-circle"></i> 500k KES/week managed</div></a>
+                <a href="#contact" class="service-card"><div class="service-icon"><i class="fas fa-search"></i></div><h3>Lead Gen & Data</h3><p>Data scraping, lead research, CRM updates — fill your pipeline.</p><div class="service-highlight"><i class="fas fa-check-circle"></i> 80% faster data entry</div></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK SAMPLES -->
+    <section id="work">
+        <div class="container">
+            <h2 class="section-title">Work Samples</h2>
+            <p class="section-sub">Real projects that demonstrate the quality and impact of my remote work.</p>
+            <div class="work-grid">
+                <a href="#contact" class="work-card"><h4>Real‑time shipping dashboard</h4><div class="work-sub">SharePoint & Power BI</div><div class="work-desc">Cloud dashboard giving global teams instant airfreight visibility.</div><div class="work-tags"><span class="work-tag">SharePoint</span><span class="work-tag">Dashboards</span></div></a>
+                <a href="#contact" class="work-card"><h4>Flight offload reduction</h4><div class="work-sub">Monitoring system</div><div class="work-desc">Remote alert system reduced flight offloads by 95%.</div><div class="work-tags"><span class="work-tag">Data analysis</span><span class="work-tag">Automation</span></div></a>
+                <a href="#contact" class="work-card"><h4>Procurement error elimination</h4><div class="work-sub">Remote checklists</div><div class="work-desc">Reduced document errors by 90% and time waste by 98%.</div><div class="work-tags"><span class="work-tag">Procurement</span><span class="work-tag">SOPs</span></div></a>
+                <a href="#contact" class="work-card"><h4>E‑citizen payment mgmt</h4><div class="work-sub">GovTech compliance</div><div class="work-desc">Managed ~500k KES weekly — 100% on time.</div><div class="work-tags"><span class="work-tag">E‑citizen</span><span class="work-tag">Compliance</span></div></a>
+                <a href="#contact" class="work-card"><h4>Sales KPI database</h4><div class="work-sub">Excel → cloud</div><div class="work-desc">Migrated manual tracking to cloud-based KPIs.</div><div class="work-tags"><span class="work-tag">Excel</span><span class="work-tag">Cloud</span></div></a>
+                <a href="#contact" class="work-card"><h4>Digital fleet checklists</h4><div class="work-sub">Google Sheets</div><div class="work-desc">Phone-friendly checklists — drivers update from anywhere.</div><div class="work-tags"><span class="work-tag">Google Workspace</span></div></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLS I USE - ALL TOOLS IDENTICAL -->
+    <section style="background: var(--gradient-soft);">
+        <div class="container">
+            <h2 class="section-title">Tools I Use</h2>
+            <p class="section-sub">Click any tool to see how I leverage it for your operations.</p>
+            <div class="tools-grid" id="toolsGrid">
+                <div class="tool-item" onclick="showToolDescription('erp')"><i class="fas fa-cubes"></i> ERP</div>
+                <div class="tool-item" onclick="showToolDescription('codices')"><i class="fas fa-calculator"></i> Codices</div>
+                <div class="tool-item" onclick="showToolDescription('quickbooks')"><i class="fab fa-quickbooks"></i> QuickBooks</div>
+                <div class="tool-item" onclick="showToolDescription('as400')"><i class="fas fa-chart-line"></i> AS400</div>
+                <div class="tool-item" onclick="showToolDescription('excel')"><i class="fas fa-file-excel"></i> Excel</div>
+                <div class="tool-item" onclick="showToolDescription('sharepoint')"><i class="fas fa-share-alt"></i> SharePoint</div>
+                <div class="tool-item" onclick="showToolDescription('ecitizen')"><i class="fas fa-cloud"></i> E‑citizen</div>
+                <div class="tool-item" onclick="showToolDescription('zapier')"><i class="fas fa-robot"></i> Zapier</div>
+                <div class="tool-item" onclick="showToolDescription('trello')"><i class="fas fa-tasks"></i> Trello</div>
+                <div class="tool-item" onclick="showToolDescription('sql')"><i class="fas fa-database"></i> SQL</div>
+                <div class="tool-item" onclick="showToolDescription('powerbi')"><i class="fas fa-chart-pie"></i> Power BI</div>
+                <div class="tool-item" onclick="showToolDescription('gsuite')"><i class="fas fa-google"></i> G Suite</div>
+            </div>
+            <!-- Tool Description Panel (SAME FOR ALL) -->
+            <div id="toolDescriptionPanel" class="tool-description-panel">
+                <button class="close-tool-panel" onclick="closeToolPanel()"><i class="fas fa-times"></i></button>
+                <div id="toolDescriptionContent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION & TRAINING (clickable cards, skills panel) -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education & Training</h2>
+            <p class="section-sub">Click any card to see the key skills gained – relevant to my career.</p>
+            <div class="edu-grid">
+                <div class="edu-card" onclick="showSkills('stpauls')"><h5>St. Paul's University</h5><p>BBA Supply Chain (2014)</p></div>
+                <div class="edu-card" onclick="showSkills('wantech')"><h5>Wantech College</h5><p>Diploma IT (2010)</p></div>
+                <div class="edu-card" onclick="showSkills('secretarial')"><h5>Wantech College</h5><p>Secretarial Cert (2010)</p></div>
+            </div>
+            <!-- Skills panel -->
+            <div id="skillsPanel" class="skills-panel">
+                <button class="close-skills-panel" onclick="closeSkillsPanel()"><i class="fas fa-times"></i></button>
+                <div id="skillsContent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT + REVIEW SECTION -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Ready to streamline your operations?</h2>
+            <p class="section-sub">Let me help you save time, reduce manual tasks, and scale your business — remotely.</p>
+            <div class="contact-block">
+                <div class="contact-links">
+                    <a href="mailto:mbithemunyao@gmail.com" class="contact-item"><i class="fas fa-envelope"></i> mbithemunyao@gmail.com</a>
+                    <a href="tel:+254715317864" class="contact-item"><i class="fas fa-phone-alt"></i> +254 715 317 864</a>
+                    <a href="https://wa.me/254715317864?text=Hi%20Catherine" target="_blank" class="contact-item"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://www.linkedin.com/in/catherine-mbithe-3949a142" target="_blank" class="contact-item"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+                <div class="schedule-row">
+                    <a href="https://calendar.google.com/calendar/u/0/r/eventedit?text=Strategy+Session+with+Catherine+Munyao&details=Discuss+your+operational+needs&add=mbithemunyao%40gmail.com" target="_blank" class="btn btn-primary"><i class="fas fa-video"></i> Book video call</a>
+                    <a href="https://wa.me/254715317864?text=Hi%20Catherine" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+                <div class="location"><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya — supporting clients worldwide</div>
+            </div>
+
+            <!-- REVIEW SECTION -->
+            <div class="review-section" id="review">
+                <h2 class="section-title" style="margin-top: 0;">Client Reviews</h2>
+                <p class="section-sub">Share your experience working with me – your feedback helps others</p>
+                <div class="review-form">
+                    <input type="text" id="reviewName" placeholder="Your name *">
+                    <div class="rating-stars" id="starRating">
+                        <i class="far fa-star" data-rating="1"></i>
+                        <i class="far fa-star" data-rating="2"></i>
+                        <i class="far fa-star" data-rating="3"></i>
+                        <i class="far fa-star" data-rating="4"></i>
+                        <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                    <select id="reviewService"><option>Remote Logistics</option><option>Virtual Procurement</option><option>Data & Dashboards</option><option>Fleet & Inventory</option><option>Export Compliance</option><option>Lead Gen & Data</option></select>
+                    <textarea id="reviewMessage" rows="3" placeholder="Write your review... *"></textarea>
+                    <button onclick="submitReview()">Submit Review <i class="fas fa-heart"></i></button>
+                    <p id="reviewConfirmation" style="margin-top: 1rem;"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#home">Home</a> <a href="#about">About</a> <a href="#services">Services</a> <a href="#work">Work samples</a>
+                <a href="#why-choose">Why Choose Us</a> <a href="#education">Education</a> <a href="#contact">Contact</a> <a href="#review">Leave Review</a>
+                <a href="mailto:mbithemunyao@gmail.com">Email</a> <a href="https://wa.me/254715317864" target="_blank">WhatsApp</a>
+                <a href="https://www.linkedin.com/in/catherine-mbithe-3949a142" target="_blank">LinkedIn</a>
+                <a href="javascript:void(0)" onclick="openAIAssistant()">AI Assistant</a>
+            </div>
+            <p>© 2026 Catherine Munyao — Remote Operations & Logistics VA</p>
+        </div>
+    </footer>
+
+    <!-- AI ASSISTANT (unchanged) -->
+    <div class="ai-assistant" id="aiAssistant">
+        <div class="ai-avatar" onclick="toggleAI()" id="aiAvatar">
+            <div class="avatar-pulse"></div>
+            <div class="avatar-image"><i class="fas fa-robot"></i></div>
+            <div class="avatar-status">🟢 Online</div>
+        </div>
+        <div class="ai-window" id="aiWindow">
+            <div class="ai-header">
+                <div class="header-left"><div class="header-avatar"><i class="fas fa-robot"></i></div><div class="header-info"><h3>Catherine's AI <span class="verified-badge"><i class="fas fa-check-circle"></i></span></h3></div></div>
+                <div class="header-actions"><button onclick="toggleAI()" class="header-btn"><i class="fas fa-minus"></i></button><button onclick="closeAI()" class="header-btn"><i class="fas fa-times"></i></button></div>
+            </div>
+            <div class="welcome-banner"><div class="welcome-content"><div class="welcome-emoji">✨</div><div class="welcome-text"><h4>Hi, I'm Catherine's AI!</h4><p>Ask me about services, examples, requirements, or book a meeting.</p></div></div></div>
+            <div class="ai-chat" id="aiChat">
+                <div class="message-row bot-row"><div class="message-avatar bot-avatar"><i class="fas fa-robot"></i></div><div class="message-content bot-content"><div style="margin-bottom:10px;">👋 I can help you with:</div><div class="action-grid"><div class="action-chip" onclick="handleIntent('explain')"><i class="fas fa-info-circle"></i> Explain services</div><div class="action-chip" onclick="handleIntent('examples')"><i class="fas fa-briefcase"></i> Project examples</div><div class="action-chip" onclick="handleIntent('requirements')"><i class="fas fa-clipboard-list"></i> Collect requirements</div><div class="action-chip" onclick="handleIntent('booking')"><i class="fas fa-calendar-check"></i> Book meeting</div></div></div></div>
+                <div id="messageContainer"></div>
+            </div>
+            <div class="ai-input"><div class="input-wrapper"><input type="text" id="userInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter') sendMessage()"><div class="input-actions"><button class="attach-btn" onclick="showActionChips()"><i class="fas fa-list"></i></button><button class="send-btn" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button></div></div><div class="typing-indicator" id="typingIndicator"><span></span><span></span><span></span></div></div>
+        </div>
+    </div>
+
+    <script>
+        // TOOL DESCRIPTIONS - ALL UNIFIED, CODICES NOW SAME STYLE AS OTHERS
+        const toolDescriptions = {
+            erp: { name: 'ERP', icon: 'fa-cubes', uses: [
+                '<strong>📦 PO Processing</strong> – Streamline approvals and vendor communication',
+                '<strong>📊 Inventory Tracking</strong> – Real‑time stock levels across warehouses',
+                '<strong>📈 Financial Reports</strong> – P&L, balance sheets, reconciliation',
+                '<strong>🤝 Supplier Management</strong> – Contracts, performance, compliance',
+                '<strong>⚙️ Reorder Automation</strong> – Set triggers to avoid stockouts'
+            ]},
+            codices: { name: 'Codices & Logistics Codes', icon: 'fa-calculator', uses: [
+                '<strong>📦 Barcode/QR Integration</strong> – Scan & track inventory in real time',
+                '<strong>🚢 Tracking Numbers</strong> – Monitor DHL/FedEx/UPS shipments',
+                '<strong>🌍 HS Codes</strong> – Classify goods for customs, calculate duties',
+                '<strong>🏷 SKU Management</strong> – Create and maintain product hierarchies',
+                '<strong>🚚 Container/ISO Codes</strong> – Track containers globally via ISO 6346',
+                '<strong>🏢 IATA/UN/LOCODE</strong> – Use airport/port codes for route planning',
+                '<strong>💻 System Status Codes</strong> – Automate workflows (IN_TRANSIT, DELIVERED)'
+            ]},
+            quickbooks: { name: 'QuickBooks', icon: 'fab fa-quickbooks', uses: [
+                '<strong>📨 Invoicing</strong> – Create and send professional invoices',
+                '<strong>💰 Expense Tracking</strong> – Categorize and monitor spending',
+                '<strong>🏦 Bank Reconciliation</strong> – Match transactions monthly',
+                '<strong>📉 P&L Statements</strong> – Generate profit/loss reports',
+                '<strong>📄 1099 Management</strong> – Contractor payment tracking'
+            ]},
+            as400: { name: 'AS400', icon: 'fas fa-chart-line', uses: [
+                '<strong>📂 Legacy Inventory</strong> – Access historical stock data',
+                '<strong>📊 Daily Sales Reports</strong> – Run operational summaries',
+                '<strong>🚚 Order Fulfillment</strong> – Monitor shipment status',
+                '<strong>👥 Customer Master</strong> – Maintain client databases',
+                '<strong>📅 Aging Reports</strong> – Track receivables and payables'
+            ]},
+            excel: { name: 'Excel', icon: 'fas fa-file-excel', uses: [
+                '<strong>📊 KPI Dashboards</strong> – Pivot tables, charts, slicers',
+                '<strong>📦 Inventory Sheets</strong> – Conditional formatting, stock alerts',
+                '<strong>📈 Delay Analysis</strong> – Identify shipping patterns',
+                '<strong>💰 Financial Models</strong> – Cost forecasting, budgeting',
+                '<strong>🤖 VBA Macros</strong> – Automate repetitive tasks'
+            ]},
+            sharepoint: { name: 'SharePoint', icon: 'fas fa-share-alt', uses: [
+                '<strong>📁 Document Libraries</strong> – Centralized remote access',
+                '<strong>🏢 Intranet Portals</strong> – SOPs, policies, announcements',
+                '<strong>⚙️ Approval Workflows</strong> – Automate purchase requests',
+                '<strong>📋 Project Lists</strong> – Track tasks and milestones',
+                '<strong>🔗 External Sharing</strong> – Secure client collaboration'
+            ]},
+            ecitizen: { name: 'E‑citizen', icon: 'fas fa-cloud', uses: [
+                '<strong>📄 Export Declarations</strong> – Process online forms',
+                '<strong>💰 Duty Payments</strong> – Manage 500k KES/week',
+                '<strong>📜 Permit Tracking</strong> – License applications',
+                '<strong>✅ Compliance Certificates</strong> – Generate for shipments',
+                '<strong>🏢 Business Registration</strong> – Renewals and updates'
+            ]},
+            zapier: { name: 'Zapier', icon: 'fas fa-robot', uses: [
+                '<strong>🔗 CRM Integration</strong> – Connect to email tools',
+                '<strong>📝 Lead Sync</strong> – Forms to Google Sheets',
+                '<strong>📧 Trello from Gmail</strong> – Create cards from emails',
+                '<strong>🔔 Slack Alerts</strong> – Notifications for new orders',
+                '<strong>💾 Automated Backups</strong> – Between cloud apps'
+            ]},
+            trello: { name: 'Trello', icon: 'fas fa-tasks', uses: [
+                '<strong>📋 Task Boards</strong> – Remote team management',
+                '<strong>🔄 Procurement Stages</strong> – Request to delivery',
+                '<strong>📅 Content Calendars</strong> – Marketing schedules',
+                '<strong>⏰ Deadline Tracking</strong> – Due dates, reminders',
+                '<strong>🤝 Client Boards</strong> – Shared project collaboration'
+            ]},
+            sql: { name: 'SQL', icon: 'fas fa-database', uses: [
+                '<strong>📊 Sales Queries</strong> – Custom reports from databases',
+                '<strong>📈 Customer Patterns</strong> – Purchase behavior analysis',
+                '<strong>🧹 Data Cleaning</strong> – Deduplicate large datasets',
+                '<strong>📦 Inventory Turnover</strong> – Generate metrics',
+                '<strong>📉 Power BI Extract</strong> – Prepare data for dashboards'
+            ]},
+            powerbi: { name: 'Power BI', icon: 'fas fa-chart-pie', uses: [
+                '<strong>🚢 Shipping Dashboard</strong> – Real‑time airfreight view',
+                '<strong>📊 Sales KPIs</strong> – Executive summaries',
+                '<strong>⏱️ Procurement Cycles</strong> – Time tracking charts',
+                '<strong>💰 Financial Reports</strong> – Interactive P&L',
+                '<strong>⛽ Fleet Efficiency</strong> – Fuel cost monitoring'
+            ]},
+            gsuite: { name: 'G Suite', icon: 'fas fa-google', uses: [
+                '<strong>📊 Sheets Inventory</strong> – Collaborative tracking',
+                '<strong>📅 Calendar Scheduling</strong> – Meeting coordination',
+                '<strong>📁 Shared Drives</strong> – Project file repository',
+                '<strong>📋 Forms Intake</strong> – Client requirement collection',
+                '<strong>📧 Gmail Filters</strong> – Automated email responses'
+            ]}
+        };
+
+        function showToolDescription(toolKey) {
+            const tool = toolDescriptions[toolKey];
+            if (!tool) return;
+            let html = `<h3><i class="fas ${tool.icon}"></i> ${tool.name}</h3><ul>`;
+            tool.uses.forEach(use => { html += `<li>${use}</li>`; });
+            html += '</ul>';
+            document.getElementById('toolDescriptionContent').innerHTML = html;
+            document.getElementById('toolDescriptionPanel').classList.add('active');
+            document.getElementById('toolDescriptionPanel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function closeToolPanel() {
+            document.getElementById('toolDescriptionPanel').classList.remove('active');
+        }
+
+        // Skills data for education (7 strong skills each)
+        const skillsData = {
+            stpauls: { title: 'St. Paul\'s University – BBA Supply Chain', icon: 'fa-graduation-cap', skills: [
+                '<strong>📦 Inventory Optimization</strong> – Demand forecasting, safety stock, ABC analysis',
+                '<strong>🚢 Global Logistics Strategy</strong> – Incoterms, multimodal, freight consolidation',
+                '<strong>📊 Procurement & Sourcing</strong> – Vendor selection, contract negotiation',
+                '<strong>📈 Supply Chain Analytics</strong> – KPI dashboards, cost-to-serve modeling',
+                '<strong>🌍 Customs & Compliance</strong> – HS classification, duty calculation',
+                '<strong>⚙️ Lean & Six Sigma</strong> – Waste reduction, process mapping',
+                '<strong>💻 ERP & Systems</strong> – SAP, Oracle, inventory modules'
+            ]},
+            wantech: { title: 'Wantech College – Diploma IT', icon: 'fa-laptop-code', skills: [
+                '<strong>📁 Database Management</strong> – SQL queries, data normalization',
+                '<strong>🔗 Network Fundamentals</strong> – TCP/IP, VPNs, remote access',
+                '<strong>📊 Excel Advanced</strong> – PivotTables, macros, Power Query',
+                '<strong>🛡️ Cybersecurity Basics</strong> – Data protection, access control',
+                '<strong>☁️ Cloud Platforms</strong> – SharePoint, Google Workspace admin',
+                '<strong>🤖 Automation Tools</strong> – Zapier, Power Automate',
+                '<strong>📋 IT Project Coordination</strong> – SDLC, agile basics, Jira'
+            ]},
+            secretarial: { title: 'Wantech College – Secretarial Cert', icon: 'fa-file-alt', skills: [
+                '<strong>📧 Executive Communication</strong> – Professional email, calendar management',
+                '<strong>📑 Document Preparation</strong> – Reports, presentations, minutes',
+                '<strong>🗂️ Record Keeping</strong> – Digital filing, version control',
+                '<strong>📞 Client Relations</strong> – Inquiry handling, follow-ups',
+                '<strong>⏱️ Time Management</strong> – Prioritization, scheduling',
+                '<strong>🖥️ Office Software Suite</strong> – Word, Excel, PowerPoint',
+                '<strong>📋 Event Coordination</strong> – Webinar setup, virtual logistics'
+            ]}
+        };
+
+        function showSkills(cardKey) {
+            const data = skillsData[cardKey];
+            if (!data) return;
+            let html = `<h3><i class="fas ${data.icon}"></i> ${data.title}</h3><div class="skills-grid">`;
+            data.skills.forEach(s => { html += `<div class="skill-item">${s}</div>`; });
+            html += '</div>';
+            document.getElementById('skillsContent').innerHTML = html;
+            document.getElementById('skillsPanel').classList.add('active');
+            document.getElementById('skillsPanel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function closeSkillsPanel() {
+            document.getElementById('skillsPanel').classList.remove('active');
+        }
+
+        // Review star rating
+        let currentRating = 0;
+        document.querySelectorAll('#starRating i').forEach(star => {
+            star.addEventListener('click', function() {
+                currentRating = this.dataset.rating;
+                document.querySelectorAll('#starRating i').forEach((s, idx) => {
+                    s.className = idx < currentRating ? 'fas fa-star' : 'far fa-star';
+                });
+            });
+        });
+
+        function submitReview() {
+            const name = document.getElementById('reviewName').value;
+            const message = document.getElementById('reviewMessage').value;
+            if (!name || !message || currentRating === 0) {
+                alert('Please fill all fields and select a rating');
+                return;
+            }
+            document.getElementById('reviewConfirmation').innerHTML = `✨ Thank you ${name}! Your ${'⭐'.repeat(currentRating)} review helps others.`;
+            document.getElementById('reviewName').value = '';
+            document.getElementById('reviewMessage').value = '';
+            document.getElementById('reviewService').selectedIndex = 0;
+            currentRating = 0;
+            document.querySelectorAll('#starRating i').forEach(s => s.className = 'far fa-star');
+        }
+
+        // AI assistant functions (simplified, same as before)
+        let aiActive = false;
+        function toggleAI() { const w=document.getElementById('aiWindow'), a=document.getElementById('aiAvatar'); aiActive=!aiActive; if(aiActive){ w.classList.add('active'); a.style.opacity='0'; setTimeout(()=>a.style.display='none',300); } else { w.classList.remove('active'); a.style.display='flex'; setTimeout(()=>a.style.opacity='1',100); } }
+        function closeAI() { if(aiActive) toggleAI(); }
+        function openAIAssistant() { if(!aiActive) toggleAI(); }
+        function addUserMessage(t) { let c=document.getElementById('messageContainer'), d=document.createElement('div'); d.className='message-row user-row'; d.innerHTML=`<div class="message-content">${t}</div>`; c.appendChild(d); scrollChat(); }
+        function addBotMessage(html) { let c=document.getElementById('messageContainer'), d=document.createElement('div'); d.className='message-row bot-row'; d.innerHTML=`<div class="message-avatar bot-avatar"><i class="fas fa-robot"></i></div><div class="message-content bot-content">${html}</div>`; c.appendChild(d); scrollChat(); }
+        function scrollChat() { document.getElementById('aiChat').scrollTop = document.getElementById('aiChat').scrollHeight; }
+        function showTyping() { document.getElementById('typingIndicator').style.display='flex'; }
+        function hideTyping() { document.getElementById('typingIndicator').style.display='none'; }
+
+        const services = {
+            logistics:{title:'🚢 Remote Logistics',desc:'Airfreight tracking, customs, 95% offload reduction.'},
+            procurement:{title:'📋 Virtual Procurement',desc:'Vendor vetting, PO management, 90% error reduction.'},
+            data:{title:'📊 Data & Dashboards',desc:'Remote KPIs, Power BI, real-time dashboards.'},
+            fleet:{title:'🚛 Fleet Management',desc:'Digital checklists, 6+ vehicles tracked.'},
+            compliance:{title:'📄 Export Compliance',desc:'E‑citizen, 500k KES/week, zero penalties.'},
+            leadgen:{title:'🎯 Lead Gen & Data',desc:'Scraping, CRM updates, 80% faster entry.'}
+        };
+
+        function handleIntent(intent) {
+            addUserMessage(intent); showTyping();
+            setTimeout(() => {
+                hideTyping();
+                if(intent==='explain') explainServices();
+                else if(intent==='examples') showExamples();
+                else if(intent==='requirements') showRequirementForm();
+                else if(intent==='booking') { 
+                    window.open('https://calendar.google.com/calendar/u/0/r/eventedit?text=Strategy+Session+with+Catherine+Munyao&details=Discuss+your+operational+needs&add=mbithemunyao%40gmail.com', '_blank'); 
+                    addBotMessage('📅 Opened Google Calendar with Catherine\'s email pre-filled. Choose a time and invite her!'); 
+                }
+            },600);
+        }
+        function explainServices() {
+            let html='<div class="action-grid">'; for(let k in services) html+=`<div class="action-chip" onclick="showServiceDetail('${k}')"><i class="fas fa-${k==='logistics'?'ship':k==='procurement'?'clipboard-list':k==='data'?'chart-bar':k==='fleet'?'truck':k==='compliance'?'file-invoice':'search'}"></i> ${services[k].title}</div>`;
+            html+='</div>'; addBotMessage(html);
+        }
+        function showServiceDetail(k) { addBotMessage(`<div style="background:var(--soft-bg);padding:1rem;border-radius:24px;"><h4>${services[k].title}</h4><p>${services[k].desc}</p><div style="display:flex;gap:10px;margin-top:15px;"><button class="action-btn primary" onclick="handleIntent('booking')">📅 Book</button><button class="action-btn secondary" onclick="handleIntent('requirements')">📋 Requirements</button></div></div>`); }
+        function showExamples() { addBotMessage(`<div><h4>📁 Project examples</h4><div style="background:var(--soft-bg);padding:1rem;border-radius:24px;"><p>• Shipping dashboard (SharePoint/Power BI)<br>• 95% offload reduction<br>• Procurement error elimination (90% fewer errors)<br>• E‑citizen 500k KES/week</p></div></div>`); }
+        function showRequirementForm() { addBotMessage(`<div><h4>📋 Tell me your needs</h4><input id='reqName' placeholder='Name' style='width:100%;margin:5px 0;padding:10px;'><input id='reqEmail' placeholder='Email' style='width:100%;margin:5px 0;padding:10px;'><textarea id='reqDesc' placeholder='Describe your goal' rows='2' style='width:100%;margin:5px 0;padding:10px;'></textarea><button class='action-btn primary' onclick='submitReq()'>Send</button></div>`); }
+        window.submitReq = function() { let name=document.getElementById('reqName')?.value, email=document.getElementById('reqEmail')?.value; if(name&&email) { addBotMessage(`✅ Thanks ${name}, Catherine will respond shortly.`); } else alert('Name & email required'); };
+        function sendMessage() {
+            let inp=document.getElementById('userInput'), msg=inp.value.trim(); if(!msg) return; addUserMessage(msg); inp.value=''; showTyping();
+            setTimeout(()=>{ hideTyping(); let l=msg.toLowerCase(); if(l.includes('explain')||l.includes('service')) handleIntent('explain'); else if(l.includes('example')) handleIntent('examples'); else if(l.includes('requirement')||l.includes('need')) handleIntent('requirements'); else if(l.includes('book')||l.includes('schedule')) handleIntent('booking'); else addBotMessage("I can explain services, show examples, collect requirements, or book a meeting. Choose an option above ☝️"); },800);
+        }
+        function showActionChips() { addBotMessage(`<div class="action-grid"><div class="action-chip" onclick="handleIntent('explain')"><i class="fas fa-info-circle"></i> Explain services</div><div class="action-chip" onclick="handleIntent('examples')"><i class="fas fa-briefcase"></i> Project examples</div><div class="action-chip" onclick="handleIntent('requirements')"><i class="fas fa-clipboard-list"></i> Collect requirements</div><div class="action-chip" onclick="handleIntent('booking')"><i class="fas fa-calendar-check"></i> Book meeting</div></div>`); }
+        function toggleMenu() { document.getElementById('navLinks').classList.toggle('active'); }
+        function closeMenu() { document.getElementById('navLinks').classList.remove('active'); }
+        document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',function(e){ const href=this.getAttribute('href'); if(href==="#"||href==="") return; const target=document.querySelector(href); if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }}));
+    </script>
+</body>
+</html>
